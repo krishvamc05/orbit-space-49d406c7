@@ -79,7 +79,7 @@ Everything on the site comes from the files supplied in the parent folder:
 - **Doctor qualification spelling:** "MBBS, DCH (OSM)" is read from the signboard; correct it if the intended text differs (e.g. DCH).
 - **Services lists** under Childcare / Ortho / Multispeciality are realistic and based on the listed specialities, but they are **indicative** — confirm the clinic actually offers each item (the page already carries a note asking patients to call and confirm).
 - **Profile details:** doctor availability, consultation fees, and whether walk-ins are accepted were not available, so the copy asks visitors to call ahead instead of promising them.
-- **Domain-dependent items:** after deploying, set the `og:image` to an absolute URL, and optionally add a `<link rel="canonical">` and a `sitemap.xml`. The Google Maps embed works without an API key; if you later add one, swap in the official Embed API URL.
+- **Custom domain:** `og:image`, `twitter:image`, `og:url`, `canonical` and the JSON-LD `url` currently point to `https://krishvamc05.github.io/orbit-space-49d406c7/`. If you move to a custom domain, update those absolute URLs in `index.html`. The Google Maps embed works without an API key; if you later add one, swap in the official Embed API URL.
 
 ## Editing tips
 
