@@ -49,13 +49,13 @@ arya-clinic-website/
 5. **Doctors** — Dr. B. Ravi Kiran (MBBS, DCH (OSM) · Children's Specialist) and Dr. B. S. Sharma (MS, Ortho), styled after the red nameplates on the clinic signboard.
 6. **Reviews** — 5.0 rating summary, bars and the three named Google reviews (4 total).
 7. **Visit us** — address, phone, opening hours (today's row highlighted automatically), live status pill, Google Map embed, call and directions buttons.
-8. **CTA band, FAQs, footer**, a **floating WhatsApp button** (bottom-right; opens `wa.me/918790485630` with a prefilled appointment message) and a **sticky Call / Directions bar** on mobile.
+8. **CTA band, FAQs, footer**, a **floating WhatsApp button** (bottom-right; opens `wa.me/918074693992` with a prefilled appointment message) and a **sticky Call / Directions bar** on mobile.
 
 ### Behaviour notes
 
 - **Opening hours** are evaluated in **India Standard Time** regardless of the visitor's timezone: Mon–Sat 8:00 AM–10:00 PM, Sun 9:00 AM–1:00 PM. The status re-checks every minute.
 - Phone links use `tel:+918790485630` (the listing's `087904 85630` without the trunk `0`).
-- The WhatsApp button uses the same number (`https://wa.me/918790485630`). If the clinic has a separate mobile/WhatsApp number, replace that link in `index.html` (search `wa.me`).
+- The WhatsApp button uses the clinic's mobile number **8074693992** (`https://wa.me/918074693992`, with `91` country code). To change it, edit the `wa.me` link in `index.html`.
 - The logo mark (`assets/logo-mark.svg`, `favicon.svg`, `apple-touch-icon.png`) is a vector redraw traced from the signboard photo — yellow "A" with a sweeping wave, eye and red pupil.
 - Motion is disabled automatically for visitors with `prefers-reduced-motion`, and all content is visible without JavaScript.
 - Basic SEO is included: meta description, Open Graph tags, `MedicalClinic` JSON-LD structured data with address, hours, phone and rating.
@@ -75,7 +75,7 @@ Everything on the site comes from the files supplied in the parent folder:
 
 ## Please verify before publishing
 
-- **Second phone number:** the signboard shows a mobile "For Appointments" number that is blurred in the supplied photo, so it was **not** included. Add it (hero, CTA, `Contact` blocks, `tel:` links and the WhatsApp button if preferred) once confirmed. Also confirm that **087904 85630** is registered on WhatsApp — the floating button currently points to it.
+- **Second phone number:** the signboard shows a mobile "For Appointments" number that is blurred in the supplied photo, so it was **not** included. The WhatsApp button already uses this mobile number (`8074693992`); add it to the hero, CTA, `Contact` blocks and `tel:` links too once you want it displayed on the page.
 - **Doctor qualification spelling:** "MBBS, DCH (OSM)" is read from the signboard; correct it if the intended text differs (e.g. DCH).
 - **Services lists** under Childcare / Ortho / Multispeciality are realistic and based on the listed specialities, but they are **indicative** — confirm the clinic actually offers each item (the page already carries a note asking patients to call and confirm).
 - **Profile details:** doctor availability, consultation fees, and whether walk-ins are accepted were not available, so the copy asks visitors to call ahead instead of promising them.
@@ -84,7 +84,7 @@ Everything on the site comes from the files supplied in the parent folder:
 ## Editing tips
 
 - **Hours:** keep three places in sync — `HOURS` in `js/main.js`, the `.hours` table in `index.html`, and `openingHoursSpecification` in the JSON-LD block.
-- **Phone number:** search `918790485630` (links, including the `wa.me` WhatsApp button) and `087904 85630` (display text) in `index.html`.
+- **Phone number:** search `918790485630` / `087904 85630` (landline `tel:` links and display text) and `wa.me/918074693992` (the WhatsApp button) in `index.html`.
 - **Colours & fonts:** change the tokens at the top of `css/styles.css` (`--navy-900`, `--yellow`, `--red`, `--font-display`, `--font-body`).
 - **Fonts:** Barlow Condensed and Manrope are loaded from Google Fonts with system fallbacks; the site still works offline with fallback fonts.
 
