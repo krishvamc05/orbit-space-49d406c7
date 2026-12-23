@@ -4,6 +4,8 @@ Marketing website for **Arya Clinic — Childcare · Ortho · Multispeciality**,
 
 The site is a fast, dependency-free static build (plain HTML, CSS and vanilla JavaScript). No build step or server is required.
 
+**Live site:** https://krishvamc05.github.io/orbit-space-49d406c7/ (GitHub Pages, served from `main`).
+
 ---
 
 ## Quick start
